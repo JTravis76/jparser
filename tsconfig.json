@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "noImplicitAny": false,
+    "noEmitOnError": true,
+    "removeComments": true,
+    "sourceMap": false,
+    "target": "ESNext",
+    "module": "ESNext",
+    "noEmit": true,
+    "baseUrl": ".",
+    "moduleResolution": "bundler",
+  },
+  "exclude": [
+    "node_modules"
+  ]
+}

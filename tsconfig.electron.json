@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "noImplicitAny": false,
+    "noEmitOnError": false,
+    "removeComments": true,
+    "sourceMap": false,
+    "target": "es2020",
+    "module": "commonjs",
+    "noEmit": false,
+    "outDir": "./dist",
+    "moduleResolution": "node",
+  },
+  "include": [
+    "./src-electron/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

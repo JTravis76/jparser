@@ -1,0 +1,32 @@
+{
+  "name": "jparser",
+  "version": "1.0.0",
+  "description": "json parser and query tool",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.node.json",
+    "watch": "tsc -p tsconfig.app.json -w",
+    "start": "electron ./dist/main.js",
+    "rollup": "rollup -c rollup.config.js"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "^6.18.6",
+    "codemirror": "^6.0.1",
+    "vanjs-core": "^1.5.3"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.0",
+    "@rollup/plugin-typescript": "^12.1.2",
+    "electron": "^34.1.1",
+    "rollup": "^4.34.8",
+    "tslib": "^2.8.1",
+    "typescript": "^5.7.3"
+  },
+  "author": "Jeremy Travis",
+  "license": "MIT",
+  "keywords": [
+    "JSON",
+    "Query",
+    "Parser"
+  ]
+}

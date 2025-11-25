@@ -1,0 +1,158 @@
+html,
+body {
+  background: #f0f0f0;
+}
+
+.container-fluid {
+  width: auto;
+}
+
+.mt-2 {
+  margin-top: 20px;
+}
+
+.mb-2 {
+  margin-bottom: 20px;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.justify-content--end {
+  justify-content: flex-end;
+}
+
+h3 {
+  margin-top: 0;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow: auto;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.hide {
+  display: none;
+}
+
+.selection {
+  background: #3399FE;
+  color: #ffffff;
+}
+
+.overflow-x-auto {
+  overflow-x: auto;
+}
+
+.split-pane_container {
+  position: relative;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: calc(100vh - 120px);
+  background-color: transparent;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.split-pane_top {
+  overflow-y: auto;
+  overflow-x: hidden;
+  /* height: calc(100vh - 80%); */
+  height: 23%;
+  min-height: 100px;
+  width: 100%;
+  background: #ffffff;
+}
+
+.split-pane_bottom {
+  position: relative;
+  background: #ABABAB;
+  /* height: calc(100vh - 20%); */
+  height: 100%;
+  min-height: 200px;
+  border: 2px solid;
+  padding: 1px;
+}
+
+.split-pane_gutter {
+  display: flex;
+  justify-content: center;
+  line-height: 0;
+  height: 14px;
+  width: 100%;
+  cursor: n-resize;
+
+  background-color: #eee;
+  background-repeat: no-repeat;
+  background-position: 50%;
+  background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAFAQMAAABo7865AAAABlBMVEVHcEzMzMzyAv2sAAAAAXRSTlMAQObYZgAAABBJREFUeF5jOAMEEAIEEFwAn3kMwcB6I2AAAAAASUVORK5CYII=');
+}
+
+.result-loading {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 6px;
+}
+
+.editor {
+  width: 100%;
+  letter-spacing: 0.5px;
+  font-size: 14px;
+  padding: 0 4px 0 4px;
+
+  &:focus-visible {
+    outline: none;
+  }
+}
+
+.status-bar {
+  margin-top: 3px;
+}
+
+/*== Modal ==*/
+.modal {
+  bottom: 0px;
+  left: 0px;
+  position: absolute;
+  right: 0px;
+  top: 0px;
+}
+
+.modal {
+  align-items: center;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  position: fixed;
+  z-index: 40;
+  overflow: hidden;
+}
+
+.modal.is-active {
+  display: flex;
+}
+
+.modal-background {
+  background-color: hsla(221, 14%, 4%, 0.86);
+}
+
+[type='file'] {
+  width: 0.1px;
+  height: 0.1px;
+  opacity: 0;
+  overflow: hidden;
+  position: absolute;
+  z-index: -1;
+}
+
+.cm-completionIcon-property:after {
+  content: 'p' !important;
+}

@@ -1,0 +1,19 @@
+table {
+  background-color: #ababab;
+}
+
+table thead tr {
+  background: rgb(243,244,249);
+  background: linear-gradient(0deg, rgba(243,244,249,1) 50%, rgba(255,255,255,1) 65%);
+}
+
+table thead tr th {
+  text-align: left;
+  padding: 4px 6px;
+  border-bottom: 1px solid #ababab;
+}
+
+table tbody tr td {
+  padding: 2px 3px;
+  background-color: #ffffff;
+}
